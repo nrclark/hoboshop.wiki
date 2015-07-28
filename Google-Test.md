@@ -7,4 +7,13 @@ autoreconf -i -f
 ./configure --prefix=/usr/local
 make
 ```
-Now, 'make install' doesn't work. 
+Now, `make install` doesn't work. To finish a standard `stow`-based installation, try the following:
+
+```shell
+mkdir -p /usr/local/stow/gtest
+cp -r include /usr/local/stow/gtest
+mkdir -p /usr/local/stow/gtest/lib
+cp lib/.libs/* /usr/local/stow/gtest/lib
+cd /usr/local/stow
+stow gtest
+```
