@@ -9,3 +9,4 @@
 
 ## Prerequisites for APT
 * [Google Test](Google Test)
+* config.guess and config.sub need to be copied or symlinked into ./buildlib
