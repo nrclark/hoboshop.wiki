@@ -4,6 +4,8 @@
 * automake
 * autoconf
 * autotools
+* autogen
+* flex, bison
 
 ## Prerequisites for APT
 * [Google Test](Google Test)
