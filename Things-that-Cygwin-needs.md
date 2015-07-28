@@ -20,3 +20,4 @@ Vendor-URL: http://www.hoboshop.org/
 Bugs: http://www.hoboshop.org/tracker
 ```
 * `#define _GNU_SOURCE` needs to be in config.h, which means it will need to be added to configure.ac
+*the `-llzma -lz -lbz2 -liconv` flags need to be added to the linker commands.
