@@ -1,1 +1,1 @@
-APT needs libdb
+APT needs libdb, libdb-devel, some docbook stuff
